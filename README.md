@@ -24,6 +24,7 @@ Go ahead and take a peek at the solutions.
 - [Project 2: Commerce]
 - [Project 3: Mail]
 - [Project 4: Network]
+- You need to create final project your own.
 
 
 I finished this course on August 06/09 2024.
