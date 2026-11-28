@@ -10,8 +10,7 @@ This course picks up where CS50x leaves off, diving more deeply into the design 
 -   ✅ Project & Final Project
 -   ✅ Slides & Notes
 
-![cs50](img/CS50.png)
-
+![cs50]
 ## Works
 
 This repository is used to store my solutions to weekly assignments. You can click on the folder to see a detailed description of weekly assignments and my achievement.
@@ -20,11 +19,11 @@ This repository is used to store my solutions to weekly assignments. You can cli
 Go ahead and take a peek at the solutions.
 
 ## Table of Contents
-- [Project 0: Search](/Project0/search)
-- [Project 1: Wiki](/Project1/wiki)
-- [Project 2: Commerce](/Project2/commerce)
-- [Project 3: Mail](/Project3/mail)
-- [Project 4: Network](/Project4/network)
+- [Project 0: Search]
+- [Project 1: Wiki]
+- [Project 2: Commerce]
+- [Project 3: Mail]
+- [Project 4: Network]
 
 
 I finished this course on August 06/09 2024.
