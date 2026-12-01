@@ -3,7 +3,7 @@ Harvard CS50W — 2026 Solutions
 <p align="center">
   <img src="https://cs50.gallerycdn.vsassets.io/extensions/cs50/ddb50/1.1.2/1691002683906/Microsoft.VisualStudio.Services.Icons.Default" alt="CS50 Duck" title="Quack!" width="150" />
 </p>
-------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------
 
 -   [Course Link](https://cs50.harvard.edu/web/2020/)
 
